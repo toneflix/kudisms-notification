@@ -1,12 +1,12 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification;
+namespace Toneflix\KudiSmsNotification;
 
 use Exception;
 use Illuminate\Contracts\Events\Dispatcher;
 use Illuminate\Notifications\Events\NotificationFailed;
 use Illuminate\Notifications\Notification;
-use ToneflixCode\KudiSmsNotification\Exceptions\CouldNotSendNotification;
+use Toneflix\KudiSmsNotification\Exceptions\CouldNotSendNotification;
 
 class KudiSmsChannel
 {

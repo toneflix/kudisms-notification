@@ -1,10 +1,10 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Tests\Database\Factories;
+namespace Toneflix\KudiSmsNotification\Tests\Database\Factories;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Support\Str;
-use ToneflixCode\KudiSmsNotification\Tests\Models\User;
+use Toneflix\KudiSmsNotification\Tests\Models\User;
 
 class UserFactory extends Factory
 {

@@ -11,7 +11,7 @@
 |
 */
 
-use ToneflixCode\KudiSmsNotification\Tests\TestCase;
+use Toneflix\KudiSmsNotification\Tests\TestCase;
 
 uses(TestCase::class)->in(__DIR__);
 

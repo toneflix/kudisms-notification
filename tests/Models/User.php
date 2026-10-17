@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Tests\Models;
+namespace Toneflix\KudiSmsNotification\Tests\Models;
 
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Factories\HasFactory;

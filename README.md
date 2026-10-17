@@ -1,7 +1,7 @@
 # KUDI SMS Notifications channel for Laravel
 
 [![Test & Lint](https://github.com/toneflix/kudisms-notification/actions/workflows/run-tests.yml/badge.svg?branch=main)](https://github.com/toneflix/kudisms-notification/actions/workflows/run-tests.yml)
-[![Latest Stable Version](http://poser.pugx.org/toneflix-code/kudisms-notification/v)](https://packagist.org/packages/toneflix-code/kudisms-notification) [![Total Downloads](http://poser.pugx.org/toneflix-code/kudisms-notification/downloads)](https://packagist.org/packages/toneflix-code/kudisms-notification) [![Latest Unstable Version](http://poser.pugx.org/toneflix-code/kudisms-notification/v/unstable)](https://packagist.org/packages/toneflix-code/kudisms-notification) [![License](http://poser.pugx.org/toneflix-code/kudisms-notification/license)](https://packagist.org/packages/toneflix-code/kudisms-notification) [![PHP Version Require](http://poser.pugx.org/toneflix-code/kudisms-notification/require/php)](https://packagist.org/packages/toneflix-code/kudisms-notification)
+[![Latest Stable Version](http://poser.pugx.org/toneflix/kudisms-notification/v)](https://packagist.org/packages/toneflix/kudisms-notification) [![Total Downloads](http://poser.pugx.org/toneflix/kudisms-notification/downloads)](https://packagist.org/packages/toneflix/kudisms-notification) [![Latest Unstable Version](http://poser.pugx.org/toneflix/kudisms-notification/v/unstable)](https://packagist.org/packages/toneflix/kudisms-notification) [![License](http://poser.pugx.org/toneflix/kudisms-notification/license)](https://packagist.org/packages/toneflix/kudisms-notification) [![PHP Version Require](http://poser.pugx.org/toneflix/kudisms-notification/require/php)](https://packagist.org/packages/toneflix/kudisms-notification)
 [![codecov](https://codecov.io/gh/toneflix/kudisms-notification/graph/badge.svg?token=2O7aFulQ9P)](https://codecov.io/gh/toneflix/kudisms-notification)
 
 This package makes it easy to send [KudiSMS notifications](https://kudisms.net) with Laravel 8.x, 9.x, 10.x, 11.x & 12.x
@@ -23,7 +23,7 @@ This package makes it easy to send [KudiSMS notifications](https://kudisms.net) 
 You can install the package via composer:
 
 ```bash
-composer require toneflix-code/kudisms-notification
+composer require toneflix/kudisms-notification
 ```
 
 ### Configuration
@@ -40,7 +40,7 @@ KUDISMS_TEST_NUMBERS=23423423423,12312312312 # Comma separated list of numbers t
 
 ### Advanced configuration
 
-Run `php artisan vendor:publish --provider="ToneflixCode\KudiSmsNotification\KudiSmsProvider"`
+Run `php artisan vendor:publish --provider="Toneflix\KudiSmsNotification\KudiSmsProvider"`
 
 ```
 /config/kudi-notification.php
@@ -51,8 +51,8 @@ Run `php artisan vendor:publish --provider="ToneflixCode\KudiSmsNotification\Kud
 Now you can use the channel in your `via()` method inside the notification:
 
 ```php
-use ToneflixCode\KudiSmsNotification\KudiSmsChannel;
-use ToneflixCode\KudiSmsNotification\KudiSmsMessage;
+use Toneflix\KudiSmsNotification\KudiSmsChannel;
+use Toneflix\KudiSmsNotification\KudiSmsMessage;
 use Illuminate\Notifications\Notification;
 
 class AccountApproved extends Notification
@@ -73,8 +73,8 @@ class AccountApproved extends Notification
 You can also create a Kudi voice call:
 
 ```php
-use ToneflixCode\KudiSmsNotification\KudiSmsChannel;
-use ToneflixCode\KudiSmsNotification\KudiSmsVoiceMessage;
+use Toneflix\KudiSmsNotification\KudiSmsChannel;
+use Toneflix\KudiSmsNotification\KudiSmsVoiceMessage;
 use Illuminate\Notifications\Notification;
 
 class AccountApproved extends Notification
@@ -95,8 +95,8 @@ class AccountApproved extends Notification
 Or create a Kudi Text To Speach call:
 
 ```php
-use ToneflixCode\KudiSmsNotification\KudiSmsChannel;
-use ToneflixCode\KudiSmsNotification\KudiSmsTTSMessage;
+use Toneflix\KudiSmsNotification\KudiSmsChannel;
+use Toneflix\KudiSmsNotification\KudiSmsTTSMessage;
 use Illuminate\Notifications\Notification;
 
 class AccountApproved extends Notification

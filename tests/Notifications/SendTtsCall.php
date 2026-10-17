@@ -1,12 +1,12 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Tests\Notifications;
+namespace Toneflix\KudiSmsNotification\Tests\Notifications;
 
 use Illuminate\Bus\Queueable;
 use Illuminate\Contracts\Queue\ShouldQueue;
 use Illuminate\Notifications\Notification;
-use ToneflixCode\KudiSmsNotification\KudiSmsChannel;
-use ToneflixCode\KudiSmsNotification\KudiSmsTTSMessage;
+use Toneflix\KudiSmsNotification\KudiSmsChannel;
+use Toneflix\KudiSmsNotification\KudiSmsTTSMessage;
 
 class SendTtsCall extends Notification implements ShouldQueue
 {
@@ -39,7 +39,7 @@ class SendTtsCall extends Notification implements ShouldQueue
      * Get the sms representation of the notification.
      *
      * @param  mixed  $notifiable notifiable
-     * @return \ToneflixCode\KudiSmsNotification\KudiSmsTTSMessage
+     * @return \Toneflix\KudiSmsNotification\KudiSmsTTSMessage
      */
     public function toKudiSms($notifiable)
     {

@@ -1,12 +1,12 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Tests\Feature;
+namespace Toneflix\KudiSmsNotification\Tests\Feature;
 
-use ToneflixCode\KudiSmsNotification\Tests\Models\User;
-use ToneflixCode\KudiSmsNotification\Tests\Notifications\SendCall;
-use ToneflixCode\KudiSmsNotification\Tests\Notifications\SendCorpSms;
-use ToneflixCode\KudiSmsNotification\Tests\Notifications\SendSms;
-use ToneflixCode\KudiSmsNotification\Tests\Notifications\SendTtsCall;
+use Toneflix\KudiSmsNotification\Tests\Models\User;
+use Toneflix\KudiSmsNotification\Tests\Notifications\SendCall;
+use Toneflix\KudiSmsNotification\Tests\Notifications\SendCorpSms;
+use Toneflix\KudiSmsNotification\Tests\Notifications\SendSms;
+use Toneflix\KudiSmsNotification\Tests\Notifications\SendTtsCall;
 
 test('user can recieve sms', function () {
     $user = User::factory()->create();

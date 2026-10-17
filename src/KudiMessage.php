@@ -1,6 +1,6 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification;
+namespace Toneflix\KudiSmsNotification;
 
 use Illuminate\Support\Traits\Macroable;
 

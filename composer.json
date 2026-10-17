@@ -1,7 +1,7 @@
 {
-  "name": "toneflix-code/kudisms-notification",
+  "name": "toneflix/kudisms-notification",
   "description": "KUDI SMS Notifications Driver for Laravel.",
-  "homepage": "https://github.com/toneflix-code/kudi-notification",
+  "homepage": "https://github.com/toneflix/kudi-notification",
   "license": "MIT",
   "keywords": [
     "SMS",
@@ -20,38 +20,38 @@
     }
   ],
   "require": {
-    "php": ">= 8.1",
+    "php": "^8.3|^8.4",
     "guzzlehttp/guzzle": "^7.0",
-    "illuminate/notifications": "^9.0|^10.0|^11.0|^12.0",
-    "illuminate/support": "^9.0|^10.0|^11.0|^12.0",
+    "illuminate/notifications": "^12.0|^13.0",
+    "illuminate/support": "^12.0|^13.0",
     "toneflix-code/kudi-sms-php": "^1.0"
   },
   "require-dev": {
     "laravel/pint": "^1.0",
     "fakerphp/faker": "^1.21",
-    "illuminate/contracts": "^9.0|^10.0|^11.0|^12.0",
-    "orchestra/testbench": "^8.8|9.0",
-    "pestphp/pest": "^2.33|^3.0",
-    "pestphp/pest-plugin-laravel": "^2.0|^3.1"
+    "illuminate/contracts": "^12.0|^13.0",
+    "orchestra/testbench": "^10.11|^11.1",
+    "pestphp/pest": "^4.4",
+    "pestphp/pest-plugin-laravel": "^4.1"
   },
   "autoload": {
     "psr-4": {
-      "ToneflixCode\\KudiSmsNotification\\": "src/",
-      "ToneflixCode\\KudiSmsNotification\\Tests\\Database\\Factories\\": "tests/database/factories"
+      "Toneflix\\KudiSmsNotification\\": "src/",
+      "Toneflix\\KudiSmsNotification\\Tests\\Database\\Factories\\": "tests/database/factories"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "ToneflixCode\\KudiSmsNotification\\Tests\\": "tests/"
+      "Toneflix\\KudiSmsNotification\\Tests\\": "tests/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "ToneflixCode\\KudiSmsNotification\\KudiSmsProvider"
+        "Toneflix\\KudiSmsNotification\\KudiSmsProvider"
       ],
       "aliases": {
-        "KudiNotification": "ToneflixCode\\KudiSmsNotification\\KudiSmsProvider\\Facades\\KudiNotification"
+        "KudiNotification": "Toneflix\\KudiSmsNotification\\KudiSmsProvider\\Facades\\KudiNotification"
       }
     }
   },

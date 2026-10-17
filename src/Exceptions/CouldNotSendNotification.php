@@ -1,10 +1,10 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Exceptions;
+namespace Toneflix\KudiSmsNotification\Exceptions;
 
 use Exception;
-use ToneflixCode\KudiSmsNotification\KudiSmsMessage;
-use ToneflixCode\KudiSmsNotification\KudiSmsVoiceMessage;
+use Toneflix\KudiSmsNotification\KudiSmsMessage;
+use Toneflix\KudiSmsNotification\KudiSmsVoiceMessage;
 
 class CouldNotSendNotification extends Exception
 {

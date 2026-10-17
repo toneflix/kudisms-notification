@@ -1,16 +1,16 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Facades;
+namespace Toneflix\KudiSmsNotification\Facades;
 
 use Illuminate\Support\Facades\Facade;
 
 /**
- * @see \ToneflixCode\KudiSmsNotification\KudiNotification
+ * @see \Toneflix\KudiSmsNotification\KudiNotification
  */
 class KudiNotification extends Facade
 {
     protected static function getFacadeAccessor()
     {
-        return \ToneflixCode\KudiSmsNotification\KudiNotification::class;
+        return \Toneflix\KudiSmsNotification\KudiNotification::class;
     }
 }

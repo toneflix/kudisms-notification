@@ -1,12 +1,12 @@
 <?php
 
-namespace ToneflixCode\KudiSmsNotification\Tests;
+namespace Toneflix\KudiSmsNotification\Tests;
 
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Orchestra\Testbench\TestCase as Orchestra;
-use ToneflixCode\KudiSmsNotification\KudiSmsProvider;
-use ToneflixCode\KudiSmsNotification\Tests\Database\Factories\UserFactory;
+use Toneflix\KudiSmsNotification\KudiSmsProvider;
+use Toneflix\KudiSmsNotification\Tests\Database\Factories\UserFactory;
 
 abstract class TestCase extends Orchestra
 {
@@ -56,7 +56,7 @@ abstract class TestCase extends Orchestra
         parent::setUp();
 
         Factory::guessFactoryNamesUsing(
-            fn (string $modelName) => 'ToneflixCode\\KudiSmsNotification\\Tests\\Database\\Factories\\' .
+            fn (string $modelName) => 'Toneflix\\KudiSmsNotification\\Tests\\Database\\Factories\\' .
             class_basename(
                 $modelName
             ) . 'Factory'

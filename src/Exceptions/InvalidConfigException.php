@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ToneflixCode\KudiSmsNotification\Exceptions;
+namespace Toneflix\KudiSmsNotification\Exceptions;
 
 class InvalidConfigException extends \Exception
 {
