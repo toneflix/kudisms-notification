@@ -4,8 +4,8 @@ namespace Toneflix\KudiSmsNotification;
 
 use Toneflix\KudiSmsNotification\Exceptions\CouldNotSendNotification;
 use Toneflix\KudiSmsNotification\Exceptions\InvalidConfigException;
-use Toneflix\KudiSmsPhp\SmsSender;
-use Toneflix\KudiSmsPhp\VoiceSender;
+use ToneflixCode\KudiSmsPhp\SmsSender;
+use ToneflixCode\KudiSmsPhp\VoiceSender;
 
 class KudiNotification
 {
